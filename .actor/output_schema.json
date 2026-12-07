@@ -1,0 +1,13 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Toolstem Financial Data output",
+  "description": "Each run stores one JSON result in the default dataset: the output of the requested tool (get_stock_snapshot, get_company_metrics, or compare_companies), with pre-computed metrics and derived signals.",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Results",
+      "description": "The tool result as JSON items in the default dataset.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
